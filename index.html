@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Albaraa Sait · Computer Science Student</title>
+  <meta name="description" content="Portfolio of Albaraa Sait, Computer Science student at Effat University, Jeddah. Projects in PHP and MySQL, Java and C++, plus research and certificates.">
+  <link rel="canonical" href="https://saitalbaraa.github.io/">
+  <meta name="theme-color" content="#0f766e">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Albaraa Sait · Computer Science Student">
+  <meta property="og:description" content="Projects in PHP and MySQL, Java and C++, research papers and certificates.">
+  <meta property="og:url" content="https://saitalbaraa.github.io/">
+  <meta property="og:image" content="https://saitalbaraa.github.io/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Apply the saved or system theme before paint to avoid a flash.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Albaraa Sait","url":"https://saitalbaraa.github.io/","email":"mailto:saitalbaraa@gmail.com","sameAs":["https://github.com/saitalbaraa"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Effat University"},"jobTitle":"Computer Science Student"}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Albaraa Sait, home"><span class="brand-mark" aria-hidden="true">AS</span><span class="brand-name">Albaraa Sait</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links"><span class="sr-only">Menu</span><span aria-hidden="true">☰</span></button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode"><span aria-hidden="true" class="theme-icon"></span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="avatar" aria-hidden="true">AS</div>
+        <div>
+          <p class="eyebrow" id="hero-headline">Computer Science student · Effat University</p>
+          <h1>Albaraa Sait</h1>
+          <p class="lead" id="hero-intro"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-ghost" href="https://github.com/saitalbaraa" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost" href="mailto:saitalbaraa@gmail.com">Email me</a>
+          </div>
+          <p class="meta-line" id="hero-meta"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="featured" aria-labelledby="featured-title">
+      <div class="container">
+        <h2 id="featured-title" class="section-title">Featured projects</h2>
+        <div class="featured-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title" class="section-title">All projects</h2>
+        <div class="toolbar">
+          <div class="filters" role="group" aria-label="Filter by category" id="filters"></div>
+          <label class="search">
+            <span class="sr-only">Search projects</span>
+            <input type="search" id="project-search" placeholder="Search by name, course or technology" autocomplete="off">
+          </label>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <div class="project-list" id="project-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container narrow">
+        <h2 id="about-title" class="section-title">About</h2>
+        <div id="about-text" class="prose"></div>
+      </div>
+    </section>
+
+    <section class="section alt" id="experience" aria-labelledby="experience-title">
+      <div class="container narrow">
+        <h2 id="experience-title" class="section-title">Experience &amp; volunteering</h2>
+        <div id="experience-list" class="timeline"></div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title" class="section-title">Skills</h2>
+        <p class="section-sub">Each skill links to the project where I used it.</p>
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <section class="section alt" id="education" aria-labelledby="education-title">
+      <div class="container narrow">
+        <h2 id="education-title" class="section-title">Education</h2>
+        <div id="education-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="certificates" aria-labelledby="cert-title">
+      <div class="container">
+        <h2 id="cert-title" class="section-title">Certificates</h2>
+        <div id="cert-grid" class="cert-grid"></div>
+      </div>
+    </section>
+
+    <section class="section alt" id="contact" aria-labelledby="contact-title">
+      <div class="container narrow center">
+        <h2 id="contact-title" class="section-title">Contact</h2>
+        <p class="lead">Want to talk about a project or an opportunity? Email is the quickest way to reach me.</p>
+        <div class="hero-actions centered">
+          <a class="btn btn-primary" href="mailto:saitalbaraa@gmail.com">saitalbaraa@gmail.com</a>
+          <a class="btn btn-ghost" href="https://github.com/saitalbaraa" rel="noopener">github.com/saitalbaraa</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Albaraa Sait · Built with HTML, CSS and JavaScript · <a href="https://github.com/saitalbaraa/saitalbaraa.github.io">Source</a></div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
