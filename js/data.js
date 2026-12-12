@@ -43,6 +43,44 @@ window.PORTFOLIO = {
 
   projects: [
     {
+      id: "wo-water-optimization",
+      title: "WO — Water Optimization",
+      tagline: "Knowledge-based AI assistant that recommends irrigation and explains every decision",
+      category: "AI",
+      featured: true,
+      status: "Complete",
+      course: "CS3081 Artificial Intelligence",
+      term: "Fall 2026",
+      team: ["Rami Alazar", "Albaraa Sait", "and teammates"],
+      role: "Team member. Everyone contributed to every part. The team developed it together on one computer, so the commits are under Rami's GitHub account.",
+      tech: ["Python", "FastAPI", "PostgreSQL", "React", "TypeScript", "Symbolic AI"],
+      cover: "assets/projects/wo-water-optimization/cover.webp",
+      problem: "Agriculture uses most of Saudi Arabia's water, much of it from non-renewable sources. On the farm, irrigation decisions depend on crop, growth stage, area, efficiency and weather, and that information usually sits in memory, paper logs or spreadsheets.",
+      solution: "WO is a web platform with a knowledge-based agent at its core. Farmers record farms, crops and water use. The agent combines that data with FAO-56 crop-water calculations and optional weather to recommend irrigation. Every recommendation shows the facts it used, the rules that fired, and what is missing. It uses no machine learning: the reasoning is symbolic, so every step can be inspected.",
+      features: [
+        "Knowledge-based agent with Horn rules, forward and backward chaining, and conflict resolution",
+        "Propositional logic tools: truth-table entailment, DPLL and resolution",
+        "Explanation engine: each recommendation lists the facts used, rules fired and missing data",
+        "Land distribution under a water budget with BFS, UCS, Greedy and A* search",
+        "Irrigation scheduling as a constraint problem (AC-3, MRV, LCV, forward checking)",
+        "FAO-56 crop-water requirement and hydroponic water-balance calculations",
+        "Arabic and English interface with full right-to-left support"
+      ],
+      results: [
+        "All 88 automated backend tests pass (checked December 2026)"
+      ],
+      images: [
+        { src: "assets/projects/wo-water-optimization/dashboard-en.webp", alt: "WO dashboard with farm statistics, water-use chart and crop distribution", caption: "Dashboard" },
+        { src: "assets/projects/wo-water-optimization/chatbot-reasoning-en.webp", alt: "Reasoning panel showing knowledge base, facts, rules, inference steps and missing data", caption: "The assistant explains its reasoning and names missing data" },
+        { src: "assets/projects/wo-water-optimization/recommendation-detail-en.webp", alt: "Recommendation detail page", caption: "Recommendation details" },
+        { src: "assets/projects/wo-water-optimization/schedule-solved-en.webp", alt: "Irrigation schedule solved by the constraint solver", caption: "Irrigation schedule solved as a CSP" },
+        { src: "assets/projects/wo-water-optimization/land-en.webp", alt: "Land distribution page", caption: "Land distribution with search algorithms" },
+        { src: "assets/projects/wo-water-optimization/kb-logic-lab-en.webp", alt: "Knowledge base logic lab", caption: "Knowledge-base logic lab" }
+      ],
+      notes: "Team project. The code lives in Rami Alazar's GitHub repository.",
+      repo: "https://github.com/engrami2006-code/Wo_Project"
+    },
+    {
       id: "ins-kino-movie-booking",
       title: "INS-KINO",
       tagline: "Full-stack cinema booking site with accounts, reviews and an interactive seat map",
@@ -54,7 +92,7 @@ window.PORTFOLIO = {
       team: ["Albaraa Sait", "Yunus ben Aissa", "Omar Almutairi"],
       role: "Team member in a group of three. Individual contributions weren't recorded per person.",
       tech: ["PHP", "MySQL", "JavaScript", "Bootstrap", "HTML & CSS"],
-      cover: "assets/projects/ins-kino-movie-booking/01-home.webp",
+      cover: "assets/projects/ins-kino-movie-booking/cover.webp",
       problem: "The course asked for a database-driven web application that uses every language taught in the class (HTML, CSS, JavaScript, PHP and SQL), with user accounts, a designed database and real interactivity.",
       solution: "INS-KINO is a small cinema site. Visitors browse movies, read reviews and see showtimes. Registered users log in, pick a free seat on a live seat map, go through a mock payment step and get a booking confirmation. Seats someone has already booked are blocked for everyone else.",
       features: [
@@ -139,50 +177,13 @@ window.PORTFOLIO = {
         "Fixed a crash on any expression containing subtraction: the lone '-' was mistaken for a number"
       ],
       images: [
-        { src: "assets/projects/postfix-expression-evaluator/run-result.webp", alt: "Terminal: 2 1 + 3 * gives Result = 9", caption: "Evaluating 2 1 + 3 *" },
+        { src: "assets/projects/postfix-expression-evaluator/terminal-runs.webp", alt: "Terminal session: four runs giving Result = 14, Result = 32, a division-by-zero error and an invalid-token error", caption: "Four runs in a terminal (re-run December 2026)" },
+        { src: "assets/projects/postfix-expression-evaluator/run-result.webp", alt: "Terminal: 2 1 + 3 * gives Result = 9", caption: "Evaluating 2 1 + 3 * (original report)" },
         { src: "assets/projects/postfix-expression-evaluator/run-division-by-zero.webp", alt: "Terminal: 3 0 / gives a division by zero error", caption: "Division by zero" },
         { src: "assets/projects/postfix-expression-evaluator/run-insufficient-operands.webp", alt: "Terminal: 2 + gives an insufficient operands error", caption: "Insufficient operands" },
         { src: "assets/projects/postfix-expression-evaluator/run-leftover-operands.webp", alt: "Terminal: 1 2 3 + gives a leftover operands error", caption: "Leftover operands" }
       ],
       repo: "https://github.com/saitalbaraa/postfix-expression-evaluator"
-    },
-    {
-      id: "wo-water-optimization",
-      title: "WO — Water Optimization",
-      tagline: "Knowledge-based AI assistant that recommends irrigation and explains every decision",
-      category: "AI",
-      featured: true,
-      status: "Complete",
-      course: "CS3081 Artificial Intelligence",
-      term: "Fall 2026",
-      team: ["Rami Alazar", "Albaraa Sait", "and teammates"],
-      role: "Team member. Everyone contributed to every part. The team developed it together on one computer, so the commits are under Rami's GitHub account.",
-      tech: ["Python", "FastAPI", "PostgreSQL", "React", "TypeScript", "Symbolic AI"],
-      cover: "assets/projects/wo-water-optimization/dashboard-en.webp",
-      problem: "Agriculture uses most of Saudi Arabia's water, much of it from non-renewable sources. On the farm, irrigation decisions depend on crop, growth stage, area, efficiency and weather, and that information usually sits in memory, paper logs or spreadsheets.",
-      solution: "WO is a web platform with a knowledge-based agent at its core. Farmers record farms, crops and water use. The agent combines that data with FAO-56 crop-water calculations and optional weather to recommend irrigation. Every recommendation shows the facts it used, the rules that fired, and what is missing. It uses no machine learning: the reasoning is symbolic, so every step can be inspected.",
-      features: [
-        "Knowledge-based agent with Horn rules, forward and backward chaining, and conflict resolution",
-        "Propositional logic tools: truth-table entailment, DPLL and resolution",
-        "Explanation engine: each recommendation lists the facts used, rules fired and missing data",
-        "Land distribution under a water budget with BFS, UCS, Greedy and A* search",
-        "Irrigation scheduling as a constraint problem (AC-3, MRV, LCV, forward checking)",
-        "FAO-56 crop-water requirement and hydroponic water-balance calculations",
-        "Arabic and English interface with full right-to-left support"
-      ],
-      results: [
-        "All 88 automated backend tests pass (checked December 2026)"
-      ],
-      images: [
-        { src: "assets/projects/wo-water-optimization/dashboard-en.webp", alt: "WO dashboard with farm statistics, water-use chart and crop distribution", caption: "Dashboard" },
-        { src: "assets/projects/wo-water-optimization/chatbot-reasoning-en.webp", alt: "Reasoning panel showing knowledge base, facts, rules, inference steps and missing data", caption: "The assistant explains its reasoning and names missing data" },
-        { src: "assets/projects/wo-water-optimization/recommendation-detail-en.webp", alt: "Recommendation detail page", caption: "Recommendation details" },
-        { src: "assets/projects/wo-water-optimization/schedule-solved-en.webp", alt: "Irrigation schedule solved by the constraint solver", caption: "Irrigation schedule solved as a CSP" },
-        { src: "assets/projects/wo-water-optimization/land-en.webp", alt: "Land distribution page", caption: "Land distribution with search algorithms" },
-        { src: "assets/projects/wo-water-optimization/kb-logic-lab-en.webp", alt: "Knowledge base logic lab", caption: "Knowledge-base logic lab" }
-      ],
-      notes: "Team project. The code lives in Rami Alazar's GitHub repository.",
-      repo: "https://github.com/engrami2006-code/Wo_Project"
     },
     {
       id: "maximum-median",
