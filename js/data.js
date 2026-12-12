@@ -12,7 +12,7 @@ window.PORTFOLIO = {
     intro: "I'm a Computer Science student at Effat University. I build web, desktop and command-line projects in PHP, Java and C++, and I like turning course ideas into things that actually run.",
     about: [
       "I'm studying for a BSc in Computer Science at Effat University in Jeddah, and I expect to graduate in Fall 2027.",
-      "My projects so far include a full-stack cinema booking site in PHP and MySQL, an object-oriented ATM simulator in Java, and a C++ expression evaluator built on hand-written data structures. I've also co-written research papers on post-quantum encryption and Boolean algebra, and I'm currently working on the requirements and UML design for a café board-game platform."
+      "My projects so far include a full-stack cinema booking site in PHP and MySQL, an object-oriented ATM simulator in Java, and a C++ expression evaluator built on hand-written data structures. I've also co-written research papers on post-quantum encryption and Boolean algebra, designed the requirements and UML for a café board-game platform, and worked in a team on WO, a knowledge-based irrigation assistant."
     ],
     email: "saitalbaraa@gmail.com",
     github: "https://github.com/saitalbaraa",
@@ -147,28 +147,97 @@ window.PORTFOLIO = {
       repo: "https://github.com/saitalbaraa/postfix-expression-evaluator"
     },
     {
+      id: "wo-water-optimization",
+      title: "WO — Water Optimization",
+      tagline: "Knowledge-based AI assistant that recommends irrigation and explains every decision",
+      category: "AI",
+      featured: true,
+      status: "Complete",
+      course: "CS3081 Artificial Intelligence",
+      term: "Fall 2026",
+      team: ["Rami Alazar", "Albaraa Sait", "and teammates"],
+      role: "Team member. Everyone contributed to every part. The team developed it together on one computer, so the commits are under Rami's GitHub account.",
+      tech: ["Python", "FastAPI", "PostgreSQL", "React", "TypeScript", "Symbolic AI"],
+      cover: "assets/projects/wo-water-optimization/dashboard-en.webp",
+      problem: "Agriculture uses most of Saudi Arabia's water, much of it from non-renewable sources. On the farm, irrigation decisions depend on crop, growth stage, area, efficiency and weather, and that information usually sits in memory, paper logs or spreadsheets.",
+      solution: "WO is a web platform with a knowledge-based agent at its core. Farmers record farms, crops and water use. The agent combines that data with FAO-56 crop-water calculations and optional weather to recommend irrigation. Every recommendation shows the facts it used, the rules that fired, and what is missing. It uses no machine learning: the reasoning is symbolic, so every step can be inspected.",
+      features: [
+        "Knowledge-based agent with Horn rules, forward and backward chaining, and conflict resolution",
+        "Propositional logic tools: truth-table entailment, DPLL and resolution",
+        "Explanation engine: each recommendation lists the facts used, rules fired and missing data",
+        "Land distribution under a water budget with BFS, UCS, Greedy and A* search",
+        "Irrigation scheduling as a constraint problem (AC-3, MRV, LCV, forward checking)",
+        "FAO-56 crop-water requirement and hydroponic water-balance calculations",
+        "Arabic and English interface with full right-to-left support"
+      ],
+      results: [
+        "All 88 automated backend tests pass (checked December 2026)"
+      ],
+      images: [
+        { src: "assets/projects/wo-water-optimization/dashboard-en.webp", alt: "WO dashboard with farm statistics, water-use chart and crop distribution", caption: "Dashboard" },
+        { src: "assets/projects/wo-water-optimization/chatbot-reasoning-en.webp", alt: "Reasoning panel showing knowledge base, facts, rules, inference steps and missing data", caption: "The assistant explains its reasoning and names missing data" },
+        { src: "assets/projects/wo-water-optimization/recommendation-detail-en.webp", alt: "Recommendation detail page", caption: "Recommendation details" },
+        { src: "assets/projects/wo-water-optimization/schedule-solved-en.webp", alt: "Irrigation schedule solved by the constraint solver", caption: "Irrigation schedule solved as a CSP" },
+        { src: "assets/projects/wo-water-optimization/land-en.webp", alt: "Land distribution page", caption: "Land distribution with search algorithms" },
+        { src: "assets/projects/wo-water-optimization/kb-logic-lab-en.webp", alt: "Knowledge base logic lab", caption: "Knowledge-base logic lab" }
+      ],
+      notes: "Team project. The code lives in Rami Alazar's GitHub repository.",
+      repo: "https://github.com/engrami2006-code/Wo_Project"
+    },
+    {
+      id: "maximum-median",
+      title: "Maximum Median: From Sequential Search to Binary Search",
+      tagline: "IEEE-style paper comparing a too-slow and an accepted C++ solution to Codeforces 1201C",
+      category: "Algorithms",
+      featured: false,
+      status: "Complete",
+      course: "CS3012 Algorithms",
+      term: "Fall 2026",
+      team: ["Suhayb Abdulqader", "Albaraa Sait"],
+      role: "Co-author. I presented the optimized binary-search approach in the project video.",
+      tech: ["C++", "Binary Search", "Algorithm Analysis"],
+      problem: "Given an odd-length array (up to 200,000 elements) and up to 10^9 increment operations, raise the array's median as high as possible. A solution that tries every candidate median does too much work.",
+      solution: "We implemented two C++ solutions. The first sorts the array and checks candidate medians one by one. It is correct but too slow. The second uses binary search on the answer. The cost of reaching a target median never decreases as the target grows, so feasibility is monotonic and the answer can be found by halving the search range.",
+      features: [
+        "Approach 1: sequential median scan, O(N log N + NK)",
+        "Approach 2: binary search on the answer with a greedy feasibility check, O(N log N + N log(K+1))",
+        "Proof of the monotonic property that makes binary search valid",
+        "IEEE-format paper with literature review, pseudocode, complexity analysis and Codeforces evidence"
+      ],
+      results: [
+        "Approach 1: Time Limit Exceeded on test 5",
+        "Approach 2: Accepted in 109 ms (time limit 2000 ms)"
+      ],
+      images: [],
+      repo: null
+    },
+    {
       id: "tawlatna",
       title: "Tawlatna (طاولتنا)",
-      tagline: "Platform that fills cafés' quiet hours with hosted board-game nights",
+      tagline: "Requirements and design for a platform that fills cafés' quiet hours with board-game nights",
       category: "Software Engineering",
       featured: false,
-      status: "In progress",
+      status: "Complete",
       course: "CS3151 Software Engineering",
       term: "Fall 2026",
       team: ["Faysal Hossain Piyal", "Albaraa Sait", "Abdullah Bawazir"],
-      role: "Team member. The project is ongoing.",
+      role: "Team member",
       tech: ["Requirements Engineering", "UML", "PlantUML"],
       problem: "Cafés in Jeddah sit half-empty on mid-week evenings and can't afford advertising. Meanwhile, people who enjoy board games have no reliable, safe, Arabic-friendly way to find organised game nights.",
-      solution: "Tawlatna is a planned mobile platform where cafés schedule board-game sessions in their off-peak hours. Players reserve seats for free and receive a QR code to check in. Cashiers log food and drink purchases, the platform earns a 15% commission on those event-night sales only, and players earn loyalty points.",
+      solution: "Tawlatna is a mobile platform design where cafés schedule board-game sessions in their off-peak hours. Players reserve seats for free and receive a QR code to check in. Cashiers log food and drink purchases, the platform earns a 15% commission on those event-night sales only, and players earn loyalty points.",
       features: [
         "Problem analysis by stakeholder: café owners, players, cashiers and platform admins",
         "Market study, Business Model Canvas and personas",
         "MoSCoW-prioritised list of 14 use cases with a traceability matrix",
-        "PlantUML use-case, activity, sequence and domain-model diagrams, plus a booking state machine"
+        "PlantUML use-case, activity, sequence and domain-model diagrams, plus a booking state machine",
+        "State-of-the-art review that tested the design against published research and platform documentation"
       ],
-      results: ["Analysis phase completed; the project continues this semester"],
+      results: [
+        "Completed for CS3151, Fall 2026",
+        "The research review flagged weak spots in the original requirements: free events lose about a third of reserved seats, café prices include 15% VAT, and offline QR check-in needs a server-side rule to avoid double use"
+      ],
       images: [],
-      notes: "This is a course project still in progress. There is no code yet, so there is no repository.",
+      notes: "A requirements and design project. There is no code, so there is no repository.",
       repo: null
     },
     {
@@ -216,11 +285,11 @@ window.PORTFOLIO = {
     { group: "Languages", items: [
       { name: "Java", used: ["atm-management-system"] },
       { name: "PHP", used: ["ins-kino-movie-booking"] },
-      { name: "C++", used: ["postfix-expression-evaluator"] },
+      { name: "C++", used: ["postfix-expression-evaluator", "maximum-median"] },
       { name: "JavaScript", used: ["ins-kino-movie-booking"] },
       { name: "SQL (MySQL)", used: ["ins-kino-movie-booking"] },
       { name: "HTML & CSS", used: ["ins-kino-movie-booking"] },
-      { name: "Python", used: [], link: { label: "AI course lab (pgmpy)", url: "https://github.com/saitalbaraa/Artificial-Inteligence-" } }
+      { name: "Python", used: ["wo-water-optimization"] }
     ]},
     { group: "Frameworks & libraries", items: [
       { name: "Bootstrap 5", used: ["ins-kino-movie-booking"] },
@@ -229,6 +298,8 @@ window.PORTFOLIO = {
     { group: "Concepts", items: [
       { name: "Object-oriented design", used: ["atm-management-system"] },
       { name: "Data structures (stacks, queues)", used: ["postfix-expression-evaluator"] },
+      { name: "Algorithm design & complexity analysis", used: ["maximum-median", "postfix-expression-evaluator"] },
+      { name: "Knowledge-based AI (logic, search, CSP)", used: ["wo-water-optimization"] },
       { name: "Relational database design", used: ["ins-kino-movie-booking"] },
       { name: "Requirements & UML", used: ["tawlatna"] },
       { name: "Research & technical writing", used: ["quantum-encryption-paper", "boolean-algebra-paper"] }

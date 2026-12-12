@@ -105,7 +105,7 @@ p { margin: 0 0 1em; }
 .prose p { font-size: 1.06rem; }
 
 /* ---------- Featured ---------- */
-.featured-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.4rem; }
+.featured-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1.4rem; }
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column; }
 .card-media { aspect-ratio: 16 / 10; background: var(--bg-alt); border-bottom: 1px solid var(--border); overflow: hidden; display: grid; place-items: center; }
 .card-media img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
